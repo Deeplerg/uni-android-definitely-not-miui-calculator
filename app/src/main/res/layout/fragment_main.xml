@@ -46,7 +46,7 @@
 
     <Button
         android:id="@+id/button_clear"
-        android:text="C"
+        android:text="AC"
         style="@style/OperatorButton"/>
     <ImageButton
         android:id="@+id/button_backspace"
